@@ -138,18 +138,51 @@ button:hover{
 .custom-radio {
     width: 20px;
     height: 20px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    accent-color: #2f6fd0;
     cursor: pointer;
 }
-.radio-group, .check-group {
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.radio-item label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #333333;
+    cursor: pointer;
+}
+
+.radio-item .custom-radio {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    accent-color: #2f6fd0;
+    cursor: pointer;
+}
+
+.check-group {
     display: flex;
     gap: 0.5rem;
 }
-.radio-container, check-container{
+
+.check-container {
     display: flex;
     flex-direction: column;
     gap: 10px;
-
 }
+
 .check-group input{
     width: 20px;
 

@@ -20,21 +20,22 @@
             <div class="campo">
                 <label for="txtTipoEstudio"><b>Tipo de estudio</b></label>
                 <div class="radio-container">
-                    <div class="radio-group">
-                        <input type="radio" name="txtTipoEstudio" value="Estudios primarios" class="custom-radio">
-                        <span>Estudios Primarios</span>
+                    <div class="radio-item">
+                        <label for="tipoEstudioPrimarios"><b>Estudios Primarios</b></label>
+                        <input type="radio" name="txtTipoEstudio" value="Estudios primarios" id="tipoEstudioPrimarios" class="custom-radio">
                     </div>
-                    <div class="radio-group">
-                        <input type="radio" name="txtTipoEstudio" value="Estudios secundarios" class="custom-radio">
-                        <span>Estudios secundarios</span>
+                    <br>
+                    <div class="radio-item">
+                        <label for="tipoEstudioSecundarios"><b>Estudios secundarios</b></label>
+                        <input type="radio" name="txtTipoEstudio" value="Estudios secundarios" id="tipoEstudioSecundarios" class="custom-radio">
                     </div>
-                    <div class="radio-group">
-                        <input type="radio" name="txtTipoEstudio" value="Posgrado" class="custom-radio">
-                        <span>Posgrado</span>
+                    <div class="radio-item">
+                        <label for="tipoEstudioPosgrado"><b>Posgrado</b></label>
+                        <input type="radio" name="txtTipoEstudio" value="Posgrado" id="tipoEstudioPosgrado" class="custom-radio">
                     </div>
-                    <div class="radio-group">
-                        <input type="radio" name="txtTipoEstudio" value="No tiene estudios" class="custom-radio">
-                        <span>No tiene estudios</span>
+                    <div class="radio-item">
+                        <label for="tipoEstudioNo"><b>No tiene estudios</b></label>
+                        <input type="radio" name="txtTipoEstudio" value="No tiene estudios" id="tipoEstudioNo" class="custom-radio">
                     </div>
                 </div>
             </div>

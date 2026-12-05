@@ -16,11 +16,24 @@
             </div>
             <div class="campo">
                 <label for="txtTipoEstudio">Tipo de estudio</label>
-                <input type="radio" name="txtTipoEstudio" value="Estudios primarios" class="custom-radio">Estudios primarios
-                <input type="radio" name="txtTipoEstudio" value="Estudios secundarios"class="custom-radio">Estudios secundarios
-                <input type="radio" name="txtTipoEstudio" value="Posgrado" class="custom-radio">Posgrado
-                <input type="radio" name="txtTipoEstudio" value="No tinee estudios" class="custom-radio">No tiene estudios
-
+                <div class="radio-group">
+                    <div class="radio-item">
+                        <label for="tipoEstudioPrimarios">Estudios primarios</label>
+                        <input type="radio" name="txtTipoEstudio" value="Estudios primarios" id="tipoEstudioPrimarios" class="custom-radio">
+                    </div>
+                    <div class="radio-item">
+                        <label for="tipoEstudioSecundarios">Estudios secundarios</label>
+                        <input type="radio" name="txtTipoEstudio" value="Estudios secundarios" id="tipoEstudioSecundarios" class="custom-radio">
+                    </div>
+                    <div class="radio-item">
+                        <label for="tipoEstudioPosgrado">Posgrado</label>
+                        <input type="radio" name="txtTipoEstudio" value="Posgrado" id="tipoEstudioPosgrado" class="custom-radio">
+                    </div>
+                    <div class="radio-item">
+                        <label for="tipoEstudioNo">No tiene estudios</label>
+                        <input type="radio" name="txtTipoEstudio" value="No tiene estudios" id="tipoEstudioNo" class="custom-radio">
+                    </div>
+                </div>
             </div>
             <button type="submit">Enviar</button>
         </form>
