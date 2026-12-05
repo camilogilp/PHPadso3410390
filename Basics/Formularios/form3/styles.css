@@ -1,4 +1,4 @@
-* {
+ * {
     box-sizing: border-box;
 }
 
@@ -30,7 +30,8 @@ form {
     width: 100%;
 }
 
-form h2 {
+form h2,
+.container > h2 {
     font-size: 1.5rem;
     color: #2f6fd0;
     text-align: center;
@@ -52,16 +53,19 @@ label {
     color: #333333;
 }
 
-input {
+input,
+textarea {
     width: 100%;
     padding: 0.75rem;
     border: 2px solid #dcdcdc;
     border-radius: 8px;
     font-size: 1rem;
+    font-family: inherit;
     transition: border-color 0.2s, box-shadow 0.2s;
 }
 
-input:focus {
+input:focus,
+textarea:focus {
     outline: none;
     border-color: #2f6fd0;
     box-shadow: 0 0 0 3px rgba(47, 111, 208, 0.2);
@@ -101,11 +105,50 @@ button:hover {
     color: #1e8449;
 }
 
+.resumen {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    width: 100%;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    background-color: #f7f9fc;
+}
+
+.resumen-fila {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.resumen-fila:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.resumen-etiqueta {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #2f6fd0;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.resumen-valor {
+    font-size: 1rem;
+    color: #333333;
+    word-break: break-word;
+}
+
 .btn-volver {
-    display: block;
+    display: inline-block;
     text-align: center;
     margin-top: 15px;
-    padding: 0.75rem;
+    padding: 0.6rem 1.2rem;
     border-radius: 8px;
     background-color: #ecf0f1;
     color: #2c3e50;
@@ -149,6 +192,7 @@ button:hover{
     flex-direction: column;
     gap: 12px;
     width: 100%;
+    margin-left: 10%;
 }
 
 .radio-item {
@@ -170,11 +214,18 @@ button:hover{
     border-radius: 50%;
     accent-color: #2f6fd0;
     cursor: pointer;
+    margin-right: 28%;
 }
 
 .check-group {
     display: flex;
+    align-items: center;
     gap: 0.5rem;
+}
+
+.check-group label {
+    font-weight: 500;
+    cursor: pointer;
 }
 
 .check-container {
@@ -185,8 +236,14 @@ button:hover{
 
 .check-group input{
     width: 20px;
-
+    height: 20px;
+    padding: 0;
+    border: none;
+    border-radius: 4px;
+    accent-color: #2f6fd0;
+    cursor: pointer;
 }
 textarea{
     width: 100%;
+    resize: vertical;
 }
